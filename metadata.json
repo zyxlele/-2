@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Study Dashboard",
+  "description": "An interactive, beautiful IELTS study planner, task tracker, vocab/paraphrase card catalog, and band score estimator.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
